@@ -22,4 +22,4 @@ The program is built around :
 - A "**geometry**" class not presented in the article contains the different geometric and mathematical objects of the model: Matrices, Vectors, Lines, Points2d, Points3d, and different methods that can be applied between these objects: Rotations, translations, distances, matrix inversion, etc.
 
 
-Some more explanations are given on my personal [page](https://logimecatronik.fr/)
+Some more explanations are given on my personal page : [https://logimecatronik.fr/](https://logimecatronik.fr/)
