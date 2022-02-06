@@ -20,3 +20,6 @@ The program is built around :
 - a "**camera**" class, which essentially contains its position and its view, as well as the few methods that allow to pass from the coordinates of the model to the coordinates of the view.
 - the different **panels** of the graphic library, which play the role of controllers between the user display and its keyboard/mouse interactions.
 - A "**geometry**" class not presented in the article contains the different geometric and mathematical objects of the model: Matrices, Vectors, Lines, Points2d, Points3d, and different methods that can be applied between these objects: Rotations, translations, distances, matrix inversion, etc.
+
+
+Some more explanations are given on my personal [page](https://logimecatronik.fr/)
