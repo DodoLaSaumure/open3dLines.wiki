@@ -23,3 +23,6 @@ The program is built around :
 
 
 Some more explanations are given on my personal page : [https://logimecatronik.fr/](https://logimecatronik.fr/)
+
+
+[[images/Moteur3d.png]]
